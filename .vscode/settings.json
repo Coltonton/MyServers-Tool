@@ -1,0 +1,7 @@
+{
+  "[json]": {
+    "editor.tabSize": 8,
+    "editor.insertSpaces": true,
+    "editor.lineHeight": 1.5
+  }
+}
